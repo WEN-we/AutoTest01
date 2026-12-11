@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3","test_user_login[case1]","tests.test_api","2026-12-11","passed","2026-12-11","TestUserApi","test_user_api","",""
+"","333","test_user_login[case3]","tests.test_api","2026-12-11","passed","2026-12-11","TestUserApi","test_user_api","",""
+"","67","test_user_login[case0]","tests.test_api","2026-12-11","passed","2026-12-11","TestUserApi","test_user_api","",""
+"","248","test_user_login[case4]","tests.test_api","2026-12-11","passed","2026-12-11","TestUserApi","test_user_api","",""
+"","1","test_user_login[case2]","tests.test_api","2026-12-11","passed","2026-12-11","TestUserApi","test_user_api","",""
